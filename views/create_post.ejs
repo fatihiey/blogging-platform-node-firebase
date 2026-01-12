@@ -1,0 +1,22 @@
+<%- include("partials/header") %>
+
+<h2>Create New Blog Post</h2>
+
+<form
+  method="POST"
+  action="/blog-created"
+  enctype="multipart/form-data"
+>
+  <label>Title</label><br />
+  <input type="text" name="title" required /><br /><br />
+
+  <label>Content</label><br />
+  <textarea name="content" rows="6" required></textarea><br /><br />
+
+  <label>Image</label><br />
+  <input type="file" name="image" accept="image/*" /><br /><br />
+
+  <button type="submit">Submit Post</button>
+</form>
+
+<%- include("partials/footer") %>

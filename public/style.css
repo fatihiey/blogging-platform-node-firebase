@@ -1,0 +1,268 @@
+/* =========================
+   GLOBAL
+========================= */
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+/* Home = blue */
+nav a[href="/main"] {
+  color: #4da3ff;
+}
+
+/* Create Post = light green */
+nav a[href="/create"] {
+  color: #6dff9c;
+}
+
+
+nav form button:hover {
+  opacity: 0.85;
+}
+
+/* =========================
+   LOGOUT BUTTON
+========================= */
+
+nav form {
+  display: inline;
+  margin: 0;
+}
+
+nav form button {
+  width: auto;             
+  padding: 6px 14px;        
+  background-color: #ff4d4d;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+/* =========================
+   FIX NAV FORM BACKGROUND
+========================= */
+
+nav form {
+  background: none;       /* remove black background at the logout */
+  padding: 0;           
+  border-radius: 0;      
+  box-shadow: none;
+}
+
+
+
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* =========================
+   FORMS (LOGIN / SIGNUP / CREATE)
+========================= */
+
+form {
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  padding: 30px;
+  background-color: #111;
+  border-radius: 10px;
+}
+
+/* Labels */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  color: #ffe066;
+  font-weight: bold;
+}
+
+/* Inputs & textarea */
+form input[type="text"] {
+  font-size: 18px;
+}
+form input[type="email"],
+form input[type="password"],
+form textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+}
+
+/* Bigger textarea */
+form textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+
+/* File input */
+form input[type="file"] {
+  margin-bottom: 20px;
+  color: #ffe066;
+}
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+
+form button {
+  background-color: #ffe066;
+  color: #000;
+  border: none;
+  padding: 14px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 6px;
+  width: 100%;
+}
+
+form button:hover {
+  opacity: 0.9;
+}
+
+/* =========================
+   BLOG POSTS
+========================= */
+
+article {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #111;
+  border-radius: 10px;
+}
+
+article h3 {
+  color: #ffe066;
+  margin-bottom: 10px;
+}
+
+article p {
+  line-height: 1.6;
+}
+
+article img {
+  margin-top: 15px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+/* =========================
+   LIKE & COMMENT BUTTONS
+========================= */
+
+article form button {
+  width: auto;
+  padding: 8px 14px;
+  margin-top: 10px;
+  background-color: #ffe066;
+}
+
+/* =========================
+   COMMENTS
+========================= */
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #aaa;
+}
+
+/* =========================
+   AUTH PAGES (LOGIN / SIGNUP)
+========================= */
+
+body.auth-page {
+  background-color: #dbeafe; 
+  display: flex;
+  flex-direction: column;      
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;           
+}
+
+/* Login / Signup form card */
+body.auth-page form {
+  background-color: #ffffff;
+  max-width: 420px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  margin-bottom: 16px;           
+}
+
+/* Login / Signup title */
+body.auth-page h2 {
+  margin-bottom: 20px;
+}
+
+/* Buttons stay yellow */
+body.auth-page form button {
+  background-color: #ffe066;
+  color: #000;
+}
+
+/* Hide main header on auth pages */
+body.auth-page header {
+  display: none;
+}
+
+/* Signup text + footer spacing */
+body.auth-page p {
+  margin: 6px 0;
+}

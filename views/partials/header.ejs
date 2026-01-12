@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Blog Platform</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="<%= typeof bodyClass !== 'undefined' ? bodyClass : '' %>">
+
+
+  <header>
+    <h1>My Blog Platform</h1>
+    <nav>
+      <a href="/main">Home</a> |
+      <a href="/create">Create Post</a> |
+      <form action="/logout" method="POST" style="display:inline;">
+        <button type="submit">Logout</button>
+      </form>
+    </nav>
+    <hr />
+  </header>

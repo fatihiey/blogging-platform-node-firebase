@@ -1,0 +1,41 @@
+<%- include("partials/header") %>
+
+<h2>Blog Posts</h2>
+
+<% if (blogs && blogs.length > 0) { %>
+  <% blogs.forEach(blog => { %>
+    <article>
+      <h3><%= blog.title %></h3>
+      <p><%= blog.content %></p>
+
+      <% if (blog.imageUrl) { %>
+        <img src="<%= blog.imageUrl %>" width="300" />
+      <% } %>
+
+      <form method="POST" action="/like">
+        <input type="hidden" name="blogId" value="<%= blog.id %>" />
+        <button type="submit">👍 Like (<%= blog.likes || 0 %>)</button>
+      </form>
+
+      <h4>Comments</h4>
+      <ul>
+        <% (blog.comments || []).forEach(comment => { %>
+          <li><%= comment %></li>
+        <% }) %>
+      </ul>
+
+      <form method="POST" action="/comment">
+        <input type="hidden" name="blogId" value="<%= blog.id %>" />
+        <input type="text" name="comment" required />
+        <button type="submit">Add Comment</button>
+      </form>
+
+      <hr />
+    </article>
+  <% }) %>
+<% } else { %>
+  <p>No blog posts yet.</p>
+<% } %>
+
+
+<%- include("partials/footer") %>
